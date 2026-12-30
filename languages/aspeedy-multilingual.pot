@@ -1,0 +1,650 @@
+# Copyright (C) 2026 forkanhossain
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: aSpeedy Multilingual 1.0.0\n"
+"Report-Msgid-Bugs-To: https://aspeedy.com\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: aspeedy-multilingual\n"
+
+#: plugin/aspeedy-multilingual/aspeedy-multilingual.php:31
+msgid "aSpeedy Multilingual needs PHP 8.1 or newer."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:35 plugin/aspeedy-multilingual/src/Admin.php:67
+msgid "Settings"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:46
+msgid "aSpeedy Multilingual is ready."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:46
+msgid "Add your second language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:50 plugin/aspeedy-multilingual/src/Admin.php:79
+msgid "aSpeedy Multilingual"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:50
+msgid "Multilingual"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:65
+msgid "Overview"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:66 plugin/aspeedy-multilingual/src/Admin.php:441 plugin/aspeedy-multilingual/src/Terms.php:363
+msgid "Languages"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:68
+msgid "String translation"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:69
+msgid "Import"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:79
+msgid "Fast multilingual sites, without heavy scripts."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:89
+msgid "%d items were given the default language."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:89
+msgid "Saved."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:92
+msgid "The default language was not changed. Tick the confirmation box to change it."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:107
+msgid "Language to add"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:107
+msgid "Choose a language…"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:113 plugin/aspeedy-multilingual/src/Overview.php:120
+msgid "Add language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:115
+msgid "Also download the WordPress translation for it from wordpress.org"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:134
+msgid "The default language lives at the root of the site (/). Other languages get a folder such as /en/."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:138
+msgid "Changing the default language changes the addresses of your pages, which can hurt search rankings."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:138
+msgid "I want to change the default language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:140
+msgid "Save Changes"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:146 plugin/aspeedy-multilingual/src/SeoPanel.php:65
+msgid "Remove"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:149
+msgid "Default language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:150 plugin/aspeedy-multilingual/src/Admin.php:166
+msgid "Name"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:151 plugin/aspeedy-multilingual/src/Admin.php:167
+msgid "Native name"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:152
+msgid "Site title (optional)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:153
+msgid "Tagline (optional)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:154
+msgid "Technical codes"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:155 plugin/aspeedy-multilingual/src/Admin.php:168
+msgid "Locale"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:161
+msgid "Add a language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:164
+msgid "My language is not in the list"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:165
+msgid "URL code (for example ca)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:178 plugin/aspeedy-multilingual/src/Admin.php:280 plugin/aspeedy-multilingual/src/Admin.php:323 plugin/aspeedy-multilingual/src/Admin.php:341 plugin/aspeedy-multilingual/src/Import.php:289 plugin/aspeedy-multilingual/src/Strings.php:183 plugin/aspeedy-multilingual/src/Strings.php:276 plugin/aspeedy-multilingual/src/Terms.php:352
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:236
+msgid "Navigation menus"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:239
+msgid "Translatable content"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:243
+msgid "Navigation menus: make one menu per language and pair them, and the header shows the right one."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:244
+msgid "Translatable categories and tags"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:251
+msgid "Language switcher"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:252
+msgid "Short name (NL, EN)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:252
+msgid "Full name (Nederlands, English)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:255
+msgid "Two languages are shown side by side. With three or more, the switcher becomes a dropdown."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:256
+msgid "Media"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:256
+msgid "Translate alt text, title and caption of media"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:256
+msgid "Open an image in the Media Library to fill in each language."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:257
+msgid "Main menu per language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:260
+msgid "Use the menu in the header"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:266
+msgid "Create the menus in the Site Editor under Navigation. The header shows the menu chosen for the visitor language."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:266
+msgid "hreflang"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:266
+msgid "Print hreflang links (and x-default) between translations"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:267
+msgid "x-default points to"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:267
+msgid "The default language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:271
+msgid "Switcher, page not translated"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:271
+msgid "Link to the home page of that language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:271
+msgid "Hide that language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:272
+msgid "SEO fields"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:272
+msgid "Automatic: on, unless Yoast, Rank Math, SEOPress or All in One SEO is active"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:272 plugin/aspeedy-multilingual/src/Overview.php:188
+msgid "Off"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:272
+msgid "Adds a per-language SEO box to pages and writes the title, description, canonical, robots, Open Graph and structured data."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:272
+msgid "Uninstall"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:272
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:358
+msgid "Language and translations"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:365
+msgid "Language of this item"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:369 plugin/aspeedy-multilingual/src/Terms.php:284
+msgid "Translations"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:377
+msgid "Edit"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:381 plugin/aspeedy-multilingual/src/Admin.php:458 plugin/aspeedy-multilingual/src/Terms.php:297 plugin/aspeedy-multilingual/src/Terms.php:380
+msgid "Add translation"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:394 plugin/aspeedy-multilingual/src/Terms.php:306
+msgid "Link an existing item"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:394 plugin/aspeedy-multilingual/src/Terms.php:306
+msgid "Or link an existing item…"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:456 plugin/aspeedy-multilingual/src/Terms.php:378
+msgid "Edit translation"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:469
+msgid "Filter by language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Admin.php:469 plugin/aspeedy-multilingual/src/Terms.php:394
+msgid "All languages"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:187
+msgid "Deactivate %s first. Two translation plugins cannot run together."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:191
+msgid "No %s data was found."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:195
+msgid "No languages were found to import."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:253
+msgid "Import finished: %1$d pages and posts, %2$d categories and tags."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:255
+msgid "Brings over languages and translation links from WPML or Polylang. Your content is not copied or changed, and the other plugin's data stays where it is. Make a database backup first."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:256
+msgid "Not imported: string translations, menus, media translations, SEO fields and WooCommerce data. Addresses stay the same only if the old setup used folders such as /en/ with no folder for the default language."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:266
+msgid "Deactivate %s first. Its data stays in the database and can then be imported."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:271
+msgid "Found languages: %1$s. Pages and posts: %2$d. Categories and tags: %3$d."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:276
+msgid "Replace my language list and default language with those of %s"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:278
+msgid "Import from %s"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Import.php:282
+msgid "No WPML or Polylang data was found on this site."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Media.php:41
+msgid "Alt text (%s)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Media.php:43
+msgid "Title (%s)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Media.php:45
+msgid "Caption (%s)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:79
+msgid "Default"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:86
+msgid "%d published pages and posts"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:89
+msgid "%1$d of %2$d published"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:92
+msgid "%d waiting as draft"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:100
+msgid "Not shown to visitors yet"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:100
+msgid "Publish the home page in this language."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:100
+msgid "Finish the home page"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:100
+msgid "Create the home page"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:108
+msgid "Welcome. Add your second language to begin."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:108
+msgid "Pick it from the list. The address, locale and hreflang codes are filled in for you."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:125
+msgid "Tools"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:127
+msgid "Gives content that has no language yet the default language. Safe to run again."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:128
+msgid "Assign default language to existing content"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:177
+msgid "Nothing published yet."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:180 plugin/aspeedy-multilingual/src/Strings.php:231 plugin/aspeedy-multilingual/src/Switcher.php:132 plugin/aspeedy-multilingual/src/Switcher.php:142 plugin/aspeedy-multilingual/src/Terms.php:272 plugin/aspeedy-multilingual/src/Terms.php:281
+msgid "Language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:180
+msgid "Its sitemap"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:188
+msgid "Sitemap"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:188
+msgid "On"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:191
+msgid "Search engines are asked not to index this site, so there is no sitemap to submit."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:191
+msgid "Change this under Settings, Reading"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:195
+msgid "Another plugin or the theme has switched the WordPress sitemap off."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:199
+msgid "Sitemap address"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:199
+msgid "Copied"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:199
+msgid "Copy link"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:199
+msgid "Open sitemap"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:203
+msgid "This sitemap is made by %s, which replaces the WordPress one."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:205
+msgid "This is the one address to submit in Google Search Console, under Sitemaps. It covers every language and updates itself. Each language also has its own file, below."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:209
+msgid "This address only works on your own computer or network. Google cannot read it: submit the address from your live site."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:216
+msgid "Left out because they are set to noindex: %d"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:246
+msgid "Still to translate"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:248
+msgid "Published content"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:249
+msgid "Drafts and other unpublished"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:258
+msgid "Everything you have published is translated."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:258
+msgid "No unpublished content is waiting."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:263
+msgid "Title"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:263
+msgid "Type"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:263
+msgid "Status"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:263
+msgid "Translate into"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Overview.php:271
+msgid "finish draft"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:29
+msgid "SEO for this language"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:48
+msgid "These fields are for the %s version of this page. Each translation has its own."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:58
+msgid "SEO title"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:58
+msgid "Shown in search results. Up to about 60 characters. Empty: the normal page title."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:59
+msgid "Meta description"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:59
+msgid "Up to about 155 characters. Empty: taken from the excerpt or the start of the page."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:60
+msgid "Canonical address (optional)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:60
+msgid "Leave empty. The page already points to itself in its own language."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:61
+msgid "Search engines"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:61
+msgid "Do not show this page in search results (noindex)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:61
+msgid "Do not follow links on this page (nofollow)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:62
+msgid "Social title (optional)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:62
+msgid "Used when the page is shared. Empty: the SEO title."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:63
+msgid "Social description (optional)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:63
+msgid "Empty: the meta description."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:65
+msgid "Social image (optional)"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:65
+msgid "Choose image"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/SeoPanel.php:65
+msgid "Empty: the featured image."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:115
+msgid "Theme: %s"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:121
+msgid "Parent theme: %s"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:134
+msgid "Plugin: %s"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:213
+msgid "Scan finished: %d strings found."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:215
+msgid "Translate the fixed texts of your theme and plugins, such as buttons and labels. Texts you typed in pages are translated on the page itself."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:217
+msgid "1. Choose where to look"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:223
+msgid "Scan for strings"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:227
+msgid "No strings yet. Scan first."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:231
+msgid "2. Translate"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:235
+msgid "Search"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:236
+msgid "Filter"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:248
+msgid "%1$d of %2$d strings translated in this language."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:255
+msgid "Original text"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:255 plugin/aspeedy-multilingual/src/Strings.php:257
+msgid "Translation"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:260
+msgid "Save translations"
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Strings.php:280
+msgid "Unknown language."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Terms.php:193
+msgid "Unknown term or language."
+msgstr ""
+
+#: plugin/aspeedy-multilingual/src/Translations.php:204
+msgid "Unknown post or language."
+msgstr ""

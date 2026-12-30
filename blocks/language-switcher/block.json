@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "aspeedy-multilingual/language-switcher",
+	"title": "Language switcher",
+	"category": "widgets",
+	"icon": "translation",
+	"description": "Links to the other languages. Goes to the translated page when there is one.",
+	"keywords": [ "language", "translate", "multilingual", "flag" ],
+	"textdomain": "aspeedy-multilingual",
+	"attributes": {
+		"display": { "type": "string", "default": "default", "enum": [ "default", "flag", "code", "native", "name" ] },
+		"flags": { "type": "string", "default": "default", "enum": [ "default", "yes", "no" ] },
+		"showCurrent": { "type": "string", "default": "default", "enum": [ "default", "yes", "no" ] }
+	},
+	"supports": { "autoRegister": true, "html": false, "spacing": { "margin": true }, "typography": { "fontSize": true } },
+	"style": "aspeedy-ml-switcher",
+	"render": "file:./render.php"
+}
